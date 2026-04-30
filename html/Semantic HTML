@@ -1,0 +1,58 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic Tags</title>
+</head> 
+<body> 
+    <header>
+        <h1>Welcome to Semantic HTML</h1>
+        <p>We would be learning about Semantic HTML and what it means to write semantic code</p>
+       <nav>
+        <ul>
+            <li><a href="Index.html">Home</a></li>
+            <li><a href="about">About us</a></li>
+            <li><a href="tel:+2347049949964">Contact us</a></li>
+            <li><a href="mailto:ephraimsamuel036@gmail.com">Book an appointment</a></li>
+        </ul>
+       </nav>
+    </header>
+    <!-- The main content of the page begins now below -->
+    <main>
+        <aside>
+            <ul>
+                <li>Related Articles</li>
+                <li>Introductory Lessons</li>
+                <li>Advanced Lessons</li>
+                <li>Questions and Answer</li>
+        </ul>
+    </aside>
+    </article>
+        <section>
+            <h2>What is Semantic HTML and why does it matter?</h2>
+            <p>Semantic HTML is the use of HTML markup to reinforce the semantics, or meaning, of the information in webpages and web applications rather than merely to define its presentation or look. Semantic HTML is important because it helps search engines and assistive technologies understand the content of a webpage, which can improve accessibility and search engine optimization (SEO).</p>
+        </section>
+        <section>
+            <h2>Benefits of Semantic HTML?</h2>
+            <p>Semantic HTML provides several benefits, including improved accessibility for users with disabilities, better search engine optimization (SEO),</p>
+            <p>and easier maintenance and readability of code for developers. By using semantic HTML, developers can create web pages that are more meaningful and easier to understand for both users and search engines.</p> 
+        </section>
+        <section>
+            <h2>What are the consequencies of improper semantic arrangement</h2>
+            <p>Improper semantic arrangement can lead to several consequences, including reduced accessibility for users with disabilities, poor search engine optimization (SEO), and difficulty in maintaining and understanding code for developers. When semantic HTML is not used correctly, it can make it harder for assistive technologies to interpret the content of a webpage, which can exclude users with disabilities from accessing important information. Additionally, search engines may have difficulty understanding the content of a webpage, which can negatively impact its ranking in search results. Finally, improper semantic arrangement can make it more difficult for developers to maintain and understand code, which can lead to errors and inefficiencies in development.</p>
+        </section>
+        <section id="about">
+            <h2>about semantics</h2>
+            <p>Semantics is the study of meaning in language. In the context of web development, semantics refers to the use of HTML tags that convey meaning about the content they contain. For example, using a <code>&lt;header&gt;</code> tag to indicate the header section of a webpage, or a <code>&lt;nav&gt;</code> tag to indicate a navigation menu. By using semantic HTML tags, developers can create web pages that are more accessible and easier to understand for both users and search engines.</p>
+        </section>
+    </article>
+    </main>
+    <hr>
+   <footer>
+        <p>Copyright &copy; 2024 Semantic HTML. All rights reserved.</p>
+   </footer>
+   </body>
+   </html>
+    
+  

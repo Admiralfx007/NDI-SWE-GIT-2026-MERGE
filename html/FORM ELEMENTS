@@ -1,0 +1,30 @@
+Elements</legend>
+ 
+                <label for="">Textarea Form Element </label><br>
+                <textarea name="" id="" rows="4" maxlength="100" placeholder="Explain"></textarea>
+                <br>
+ 
+                <label for="">Select Input</label>
+                <select name="" id="">
+                    <option value="salmon">Salmon</option>
+                    <option value="titus">Titus</option>
+                    <option value="catfish">Catfish</option>
+                </select>
+ 
+                <br>
+ 
+                <label for="places">Place</label>
+                <input list="listPlaces" type="text" id="places" name="places">
+ 
+                <datalist id="listPlaces">
+                    <option value="Lagos">
+                    <option value="Abuja">
+                    <option value="Port Harcourt">
+                </datalist>
+ 
+            </fieldset>
+        </form>
+ 
+    </main>
+</body>
+</html>
